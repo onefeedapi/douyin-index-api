@@ -34,3 +34,9 @@ python3 report.py --related --live '咖啡' --until 2026-09-27 --max-price 0.02 
 ```
 
 历史查询包含起止日。每个词最多 50 个字符，用英文逗号分隔。未收录的词可能缺席。关联词取截至指定日期最近一个完整周。两条查询分别计费，重复运行会发起新请求。账单信息输出到标准错误，方便单独保存 CSV。
+
+**[巨量算数关键词趋势](https://onefeedapi.com/zh/apis/douyin/index/keywords/history/?utm_source=github&utm_medium=referral&utm_campaign=douyin-index-api&utm_content=field_note)**
+
+如果周一指数为 80、周三为 100，中间缺一天，就不能把 25% 标成周三的日涨幅。
+
+Leave daily change blank when the previous calendar day is missing.
