@@ -1,4 +1,13 @@
-# 抖音指数 API · Douyin keyword trends
+# 抖音巨量算数关键词热度趋势与关联词 API · Douyin keyword trends and related terms API
+
+[中文教程](README.zh-CN.md) · [English guide](README.en.md)
+
+[免费注册并领取试用额度](https://onefeedapi.com/console/?utm_source=github&utm_medium=referral&utm_campaign=douyin-index-api&utm_content=readme_zh) · [查看定价](https://onefeedapi.com/zh/pricing/?utm_source=github&utm_medium=referral&utm_campaign=douyin-index-api&utm_content=readme_zh) · [Sign up for trial credit](https://onefeedapi.com/en/console/?utm_source=github&utm_medium=referral&utm_campaign=douyin-index-api&utm_content=readme_en) · [Pricing](https://onefeedapi.com/pricing/?utm_source=github&utm_medium=referral&utm_campaign=douyin-index-api&utm_content=readme_en)
+
+| 中文接口文档 | API reference |
+|---|---|
+| [抖音巨量算数关键词热度趋势](https://onefeedapi.com/zh/apis/douyin/index/keywords/history/?utm_source=github&utm_medium=referral&utm_campaign=douyin-index-api&utm_content=reference_zh) | [Douyin trend-index keyword trends](https://onefeedapi.com/apis/douyin/index/keywords/history/?utm_source=github&utm_medium=referral&utm_campaign=douyin-index-api&utm_content=reference_en) |
+| [抖音巨量算数关联词](https://onefeedapi.com/zh/apis/douyin/index/keywords/related/?utm_source=github&utm_medium=referral&utm_campaign=douyin-index-api&utm_content=reference_zh) | [Douyin trend-index related keywords](https://onefeedapi.com/apis/douyin/index/keywords/related/?utm_source=github&utm_medium=referral&utm_campaign=douyin-index-api&utm_content=reference_en) |
 
 把巨量算数的每日搜索指数、综合指数和搜索指数日涨跌幅导出为 CSV。可在一次历史查询中比较 1–5 个词，也能单独查询一个词的周关联词。指数是热度分值，不能当作搜索次数。
 
