@@ -34,7 +34,7 @@ Daily change compares consecutive calendar days within each keyword. Missing val
 
 ## Live queries · 可选付费查询
 
-Install the [OneFeedAPI SDK](https://github.com/onefeedapi/onefeedapi-python) and set ONEFEED_API_KEY in your local secret manager. Review [pricing](https://onefeedapi.com/pricing/) first. Each command below makes a separate request, capped at USD 0.02. Empty results and some errors may incur charges.
+Install the [OneFeedAPI SDK](https://github.com/onefeedapi/onefeedapi-python) and set ONEFEED_API_KEY in your local secret manager. Review [pricing](https://onefeedapi.com/pricing/) first. Each command below makes a separate request, capped at USD 0.02. Successful empty pages may use credits. Failed requests are free.
 
 ```sh
 python3 -m pip install onefeedapi
