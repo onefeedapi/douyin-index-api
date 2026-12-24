@@ -13,6 +13,35 @@
 
 [中文文档](https://onefeedapi.com/zh/apis/douyin/index/keywords/history/?utm_source=github&utm_medium=referral&utm_campaign=douyin-index-api) · [Daily history](https://onefeedapi.com/apis/douyin/index/keywords/history/?utm_source=github&utm_medium=referral&utm_campaign=douyin-index-api) · [Related terms](https://onefeedapi.com/apis/douyin/index/keywords/related/?utm_source=github&utm_medium=referral&utm_campaign=douyin-index-api)
 
+<!-- task-install -->
+
+## 对齐日期再比较热度 · Compare keywords on shared dates
+
+[查看技能说明 · Review instructions](https://github.com/onefeedapi/skills/tree/main/douyin-keyword-index)
+
+```sh
+npx skills add onefeedapi/skills --skill douyin-keyword-index
+```
+
+只用样本。词 A 在周一、周二指数为 90、110，词 B 仅周二为 105。只比较周二，不把缺失值补成零。
+
+A scores 90 on Monday and 110 on Tuesday. B has only a Tuesday observation of 105. Compare Tuesday only. The five-point gap is an index difference.
+
+<details>
+<summary>其他任务 · Choose one command</summary>
+
+[抖音巨量算数关联词选题 · douyin-related-keywords](https://github.com/onefeedapi/skills/tree/main/douyin-related-keywords)
+
+`npx skills add onefeedapi/skills --skill douyin-related-keywords`
+
+[巨量算数关键词人群 TGI · douyin-keyword-tgi](https://github.com/onefeedapi/skills/tree/main/douyin-keyword-tgi)
+
+`npx skills add onefeedapi/skills --skill douyin-keyword-tgi`
+
+</details>
+
+<!-- /task-install -->
+
 ## Offline demo · 免费离线运行
 
 Python 3.9+ with synthetic data. No network or key required.

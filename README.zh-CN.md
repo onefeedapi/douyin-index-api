@@ -4,6 +4,33 @@
 
 比较咖啡和茶的搜索趋势时，用相同日期范围，按关键词分别计算日变化。样例中咖啡指数从 120 升到 150，日增幅为 25%。第三天缺值，不能记成下跌 100%。
 
+<!-- task-install -->
+
+## 对齐日期再比较热度
+
+[查看技能说明](https://github.com/onefeedapi/skills/tree/main/douyin-keyword-index)
+
+```sh
+npx skills add onefeedapi/skills --skill douyin-keyword-index
+```
+
+只用样本。词 A 在周一、周二指数为 90、110，词 B 仅周二为 105。只比较周二，不把缺失值补成零。
+
+<details>
+<summary>其他任务，按需选择一条命令</summary>
+
+[抖音巨量算数关联词选题](https://github.com/onefeedapi/skills/tree/main/douyin-related-keywords)
+
+`npx skills add onefeedapi/skills --skill douyin-related-keywords`
+
+[巨量算数关键词人群 TGI](https://github.com/onefeedapi/skills/tree/main/douyin-keyword-tgi)
+
+`npx skills add onefeedapi/skills --skill douyin-keyword-tgi`
+
+</details>
+
+<!-- /task-install -->
+
 ## 示例与结果核对
 
 在仓库根目录运行。

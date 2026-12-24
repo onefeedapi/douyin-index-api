@@ -4,6 +4,33 @@
 
 Use identical dates for coffee and tea and calculate changes within each series. Coffee moves from 120 to 150, a 25% gain. Leave day three blank because a missing reading gives no evidence of a decline.
 
+<!-- task-install -->
+
+## Compare keywords on shared dates
+
+[Review instructions](https://github.com/onefeedapi/skills/tree/main/douyin-keyword-index)
+
+```sh
+npx skills add onefeedapi/skills --skill douyin-keyword-index
+```
+
+A scores 90 on Monday and 110 on Tuesday. B has only a Tuesday observation of 105. Compare Tuesday only. The five-point gap is an index difference.
+
+<details>
+<summary>Other tasks — choose one command</summary>
+
+[douyin-related-keywords](https://github.com/onefeedapi/skills/tree/main/douyin-related-keywords)
+
+`npx skills add onefeedapi/skills --skill douyin-related-keywords`
+
+[douyin-keyword-tgi](https://github.com/onefeedapi/skills/tree/main/douyin-keyword-tgi)
+
+`npx skills add onefeedapi/skills --skill douyin-keyword-tgi`
+
+</details>
+
+<!-- /task-install -->
+
 ## Try the example and check the result
 
 Run from the repository root.
